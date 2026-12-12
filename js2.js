@@ -89,7 +89,7 @@ if (username === "admin") {
 
 
 let isNic=true;
-let nicNo="123456789";
+let nicNo="123456789v";
 let centerNo=2;
 let votingPass=true;
 
@@ -99,7 +99,7 @@ if(votingPass === true)
     {
         if(isNic === true)
         {
-            if(nicNo === "123456789v")
+            if(nicNo === "123456789")
             {
               console.log("eligible for votting");
             }
