@@ -51,3 +51,80 @@ if(ages>=18){
 
 //if else if else statement
 
+
+//75 a
+//60 b
+//50 c
+//40 d
+//0 f
+
+
+let marks=25;
+
+if(marks>=75){
+    console.log("grade A");
+} else if(marks>=60){
+    console.log("grade B");
+} else if(marks>=50){
+    console.log("grade C");
+}else if(marks>=40){
+    console.log("grade D");
+}else{
+    console.log("fail");
+}
+
+
+let username = "admin=";
+let password = "admin123";
+
+if (username === "admin") {
+    if (password === "admin123") {
+        console.log("login successful");
+    } else {
+        console.log("user name is correct password is wrong");
+    }
+} else {
+    console.log("login failed");
+}
+
+
+let isNic=true;
+let nicNo="123456789";
+let centerNo=2;
+let votingPass=true;
+
+if(votingPass === true)
+{
+    if(centerNo === 2)
+    {
+        if(isNic === true)
+        {
+            if(nicNo === "123456789v")
+            {
+              console.log("eligible for votting");
+            }
+            else
+                {
+                    console.log("not correct nic number");
+                }        
+        }
+        else{
+            console.log("NIC is wrong");
+        }
+    }
+    else
+    {
+        console.log("not correct center");
+    }
+}
+else
+{
+    console.log("not ealigible for voting");
+}
+
+
+
+
+
+
+
