@@ -1,3 +1,6 @@
+
+
+
 //operators in javascript
 
 //aritmatic operations  
@@ -89,7 +92,7 @@ if (username === "admin") {
 
 
 let isNic=true;
-let nicNo="123456789v";
+let nicNo="123456789";
 let centerNo=2;
 let votingPass=true;
 
@@ -121,6 +124,9 @@ else
 {
     console.log("not ealigible for voting");
 }
+
+
+
 
 
 
