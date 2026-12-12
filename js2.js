@@ -1,129 +1,139 @@
 
 
 
-//operators in javascript
+// //operators in javascript
 
-//aritmatic operations  
-//+, -, *, /, %
+// //aritmatic operations  
+// //+, -, *, /, %
 
-//assignment operators
-//=, +=, -=, *=, %=
+// //assignment operators
+// //=, +=, -=, *=, %=
 
-//comparison operators
-//==, ===, !=, !==, >, <, >=, <=
+// //comparison operators
+// //==, ===, !=, !==, >, <, >=, <=
 
-//logical operators     
-//&&, ||, !
+// //logical operators     
+// //&&, ||, !
 
-//bitwise operators
-//&, |, ^, ~, <<, >>, >>>
+// //bitwise operators
+// //&, |, ^, ~, <<, >>, >>>
 
-//type of operator
-
-
-
-let a=100;
-let b=20;
-let output= a%b;
-console.log(output);
+// //type of operator
 
 
-//conditional operator
 
-//if 
-//if else
-//if else if else
-//switch statement  
-//ternary operator
-
-//if statement
-let age=20;
-
-if(age>=18){
-    console.log("eligible for vote");
-}
-
-//if else statement
-let ages=10;
-
-if(ages>=18){
-    console.log("eligible for vote");
-} else {
-    console.log("not eligible for vote");
-}   
-
-//if else if else statement
+// let a=100;
+// let b=20;
+// let output= a%b;
+// console.log(output);
 
 
-//75 a
-//60 b
-//50 c
-//40 d
-//0 f
+// //conditional operator
+
+// //if 
+// //if else
+// //if else if else
+// //switch statement  
+// //ternary operator
+
+// //if statement
+// let age=20;
+
+// if(age>=18){
+//     console.log("eligible for vote");
+// }
+
+// //if else statement
+// let ages=10;
+
+// if(ages>=18){
+//     console.log("eligible for vote");
+// } else {
+//     console.log("not eligible for vote");
+// }   
+
+// //if else if else statement
 
 
-let marks=25;
-
-if(marks>=75){
-    console.log("grade A");
-} else if(marks>=60){
-    console.log("grade B");
-} else if(marks>=50){
-    console.log("grade C");
-}else if(marks>=40){
-    console.log("grade D");
-}else{
-    console.log("fail");
-}
+// //75 a
+// //60 b
+// //50 c
+// //40 d
+// //0 f
 
 
-let username = "admin=";
-let password = "admin123";
+// let marks=25;
 
-if (username === "admin") {
-    if (password === "admin123") {
-        console.log("login successful");
-    } else {
-        console.log("user name is correct password is wrong");
-    }
-} else {
-    console.log("login failed");
-}
+// if(marks>=75){
+//     console.log("grade A");
+// } else if(marks>=60){
+//     console.log("grade B");
+// } else if(marks>=50){
+//     console.log("grade C");
+// }else if(marks>=40){
+//     console.log("grade D");
+// }else{
+//     console.log("fail");
+// }
 
 
-let isNic=true;
-let nicNo="123456789";
-let centerNo=2;
-let votingPass=true;
+// let username = "admin=";
+// let password = "admin123";
 
-if(votingPass === true)
-{
-    if(centerNo === 2)
-    {
-        if(isNic === true)
-        {
-            if(nicNo === "123456789")
-            {
-              console.log("eligible for votting");
-            }
-            else
-                {
-                    console.log("not correct nic number");
-                }        
-        }
-        else{
-            console.log("NIC is wrong");
-        }
-    }
-    else
-    {
-        console.log("not correct center");
-    }
-}
-else
-{
-    console.log("not ealigible for voting");
-}
+// if (username === "admin") {
+//     if (password === "admin123") {
+//         console.log("login successful");
+//     } else {
+//         console.log("user name is correct password is wrong");
+//     }
+// } else {
+//     console.log("login failed");
+// }
+
+
+// let isNic=true;
+// let nicNo="123456789";
+// let centerNo=2;
+// let votingPass=true;
+
+// if(votingPass === true)
+// {
+//     if(centerNo === 2)
+//     {
+//         if(isNic === true)
+//         {
+//             if(nicNo === "123456789")
+//             {
+//               console.log("eligible for votting");
+//             }
+//             else
+//                 {
+//                     console.log("not correct nic number");
+//                 }        
+//         }
+//         else{
+//             console.log("NIC is wrong");
+//         }
+//     }
+//     else
+//     {
+//         console.log("not correct center");
+//     }
+// }
+// else
+// {
+//     console.log("not ealigible for voting");
+// }
+
+let y=5;
+// console.log(y);
+// console.log(++y);
+// console.log(y++);
+// console.log(y);
+// console.log(++y);
+// console.log(y++);
+console.log("result" + ++y);
+
 
 
 
