@@ -125,15 +125,31 @@
 //     console.log("not ealigible for voting");
 // }
 
-let y=5;
-console.log(y);
-console.log(++y);
-console.log(y++);
-console.log(y);
-console.log(++y);
-console.log(y++);
-console.log("result" + ++y);
+// let y=5;
+// console.log(y);
+// console.log(++y);
+// console.log(y++);
+// console.log(y);
+// console.log(++y);
+// console.log(y++);
+// console.log("result" + ++y);
 
+
+let isRainning = true;
+if(isRainning)
+{
+    console.log("you need to bring your umbralla ");
+}
+else
+{
+    console.log("You do no bring to umbralla");
+}
+
+
+let marks=30;
+
+let result = (marks >= 75) ? "your are exxcelent" : (marks >= 35) ? "your are pass" : "your are fail";
+console.log(result);
 
 
 
